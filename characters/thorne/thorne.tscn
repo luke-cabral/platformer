@@ -1,10 +1,11 @@
-[gd_scene load_steps=62 format=3 uid="uid://bsr4ykxb25vlh"]
+[gd_scene load_steps=61 format=3 uid="uid://bsr4ykxb25vlh"]
 
 [ext_resource type="Script" path="res://characters/thorne/Thorne.gd" id="1_pvp80"]
 [ext_resource type="Texture2D" uid="uid://dvjjkfkcfaqaw" path="res://characters/thorne/thorne run.png" id="2_yspyp"]
 [ext_resource type="Texture2D" uid="uid://ddhg22y10e8q8" path="res://characters/thorne/thorne pirate.png" id="3_n5t3f"]
 [ext_resource type="Texture2D" uid="uid://ca1a3k117lkts" path="res://characters/thorne/thorn armeless.png" id="4_2t1tc"]
 [ext_resource type="Texture2D" uid="uid://bx3itsl6grk5v" path="res://characters/thorne/thornewall.png" id="5_6vk27"]
+[ext_resource type="Texture2D" uid="uid://1po1umvavdct" path="res://characters/thorne/thorn.png" id="14_still"]
 [ext_resource type="Script" path="res://master/Camera2D.gd" id="6_qdtby"]
 [ext_resource type="Texture2D" uid="uid://v0t8a10v3wlt" path="res://characters/thorne/armt.png" id="7_dyfj3"]
 [ext_resource type="Texture2D" uid="uid://b7w23beub5u2g" path="res://characters/thorne/slash.png" id="8_ikj3o"]
@@ -30,55 +31,52 @@ region = Rect2(3840, 0, 1920, 1080)
 atlas = ExtResource("3_n5t3f")
 region = Rect2(5760, 0, 1920, 1080)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fifmt"]
-load_path = "res://.godot/imported/thorne run.png-5eae787af66e5992c0c4a4e1ec9c53cf.ctex"
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_srwa3"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(0, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gwlh3"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(1920, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6uopj"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(3840, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ckfg4"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(5760, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qavkw"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(0, 1080, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_em6io"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(1920, 1080, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3gl03"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(3840, 1080, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_850bc"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(5760, 1080, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_s7wdg"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(0, 2160, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2w003"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(1920, 2160, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ydefd"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(3840, 2160, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_t2830"]
-atlas = SubResource("CompressedTexture2D_fifmt")
+atlas = ExtResource("2_yspyp")
 region = Rect2(5760, 2160, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hw3bc"]
@@ -129,11 +127,8 @@ region = Rect2(3840, 2160, 1920, 1080)
 atlas = ExtResource("3_n5t3f")
 region = Rect2(5760, 2160, 1920, 1080)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fp3jq"]
-load_path = "res://.godot/imported/thorn.png-0e7c1ce476fa31daf62f645ef6f5e64d.ctex"
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_fvil8"]
-atlas = SubResource("CompressedTexture2D_fp3jq")
+atlas = ExtResource("14_still")
 region = Rect2(0, 0, 1920, 1080)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_opyap"]

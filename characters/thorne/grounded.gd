@@ -166,6 +166,10 @@ func _physics_process(delta):
 				var yAxis = Input.get_joy_axis(0 ,3)
 				if abs(xAxis) > deadzone || abs(yAxis) > deadzone:
 					controllerangle = Vector2(xAxis, yAxis).angle()
+				elif Input.get_connected_joypads().is_empty():
+					var aim = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+					if aim != Vector2.ZERO:
+						controllerangle = aim.angle()
 				arm.visible = true
 				arm.rotation = controllerangle
 				arm.shooting = true
